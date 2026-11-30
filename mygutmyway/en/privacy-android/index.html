@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy (Android) — My Gut, My Way</title>
+<style>
+  :root { color-scheme: light dark; --accent: #52885f; }
+  body {
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    max-width: 42rem; margin: 0 auto; padding: 3rem 1.4rem 5rem;
+    color: #26231f; background: #faf7f2;
+  }
+  @media (prefers-color-scheme: dark) { body { color: #ece7e0; background: #17150f; } :root { --accent: #8cc39a; } }
+  a { color: var(--accent); }
+  h1 { font-size: 1.75rem; margin-bottom: .2rem; }
+  h2 { font-size: 1.12rem; margin-top: 2.5rem; }
+  .meta { opacity: .6; font-size: .9rem; margin-top: 0; }
+  .lead { font-size: 1.05rem; }
+  .box { border-left: 4px solid var(--accent); padding: .2rem 1rem; margin: 1.5rem 0; background: rgba(82,136,95,.08); border-radius: 6px; }
+  ul { padding-left: 1.2rem; }
+  li { margin-bottom: .5rem; }
+  footer { margin-top: 3.5rem; opacity: .6; font-size: .9rem; }
+</style>
+</head>
+<body>
+
+<h1>Privacy Policy</h1>
+<p class="meta">My Gut, My Way for Android · updated 30 November 2026 · <a href="../../privacy-android/">Italiano</a> · <a href="../privacy/">iPhone version</a></p>
+
+<p class="lead">My Gut, My Way has no accounts and no servers, and its developer
+receives none of your data. Your meal and symptom diary, the foods you avoid, your
+recipes and your pantry stay on your phone. Below is every moment the app talks to
+the outside world, and exactly what leaves your hands.</p>
+
+<h2>What the app does</h2>
+<p>It suggests recipes that respect the foods you say you avoid, keeps a diary of
+meals, drinks, symptoms and other factors, plans the week's menu and shopping list,
+and helps you check labels and menus. It is not a medical device: it doesn't
+diagnose and doesn't treat. See the <a href="../terms-android/">Terms of Use</a>.</p>
+
+<h2>Where your data lives</h2>
+<p>Everything you enter — profile, foods to avoid, diary, saved recipes, menu,
+shopping list, pantry, reminders — is stored in the app's private storage <strong>on
+your phone</strong>, protected by Android's encryption. There is no sign-up and no
+sync with servers of ours.</p>
+<p>Your diary contains health data. That's exactly why it stays on the phone: it
+doesn't come to us, and the written diary isn't sent to any AI assistant, not even one
+you connect yourself. What can leave it is the <strong>name of a dish</strong> the app
+doesn't know, sent on its own to Wikipedia to read what the dish is made of (see
+<a href="#sources">below</a>), and, only if you connected your own key, the
+<strong>photo of a meal</strong> you take (see <a href="#assistant">the assistant</a>).</p>
+<p>Your data is <strong>not part of Google's automatic backup</strong>: it stays on
+this phone and doesn't move to a new one. To take it with you, use the CSV export. If
+you delete the app, the data goes with it.</p>
+
+<h2>Camera and photos</h2>
+<p>The camera is used to read food labels, barcodes, restaurant menus and your pantry.
+Text, codes and foods are recognised <strong>on your phone</strong>, with Google's ML
+Kit built into the app: the photo isn't uploaded anywhere. If you pick a photo from
+your gallery, the Android picker hands the app only the photo you choose.</p>
+<p>Like Google's other developer tools, ML Kit does send Google some diagnostic data
+about how it works: the phone's maker, model and Android version, the app's name and
+version, how long it took, any error codes, together with an identifier tied to this
+installation that, according to Google, isn't used to identify a person. The photo
+and the text read aren't included. Google uses this data for diagnostics and to
+measure ML Kit usage; the full list is on <a
+href="https://developers.google.com/ml-kit/android-data-disclosure">Google's ML Kit
+data page</a>. We don't see it.</p>
+
+<h2 id="assistant">The recipe assistant</h2>
+<p>On Android there's no assistant that runs inside the phone. AI recipe ideas come
+only if you add <strong>your own ChatGPT (OpenAI), Gemini (Google) or Claude
+(Anthropic) key</strong>, and after asking for your consent. Without a key the app
+still works, with its own dish book.</p>
+<ul>
+  <li>That company receives only the recipe request — meal, time, cuisine, foods to
+  leave out, the dish you check, what you type.</li>
+  <li>If you use “Cook from my fridge”, or photograph a meal in the diary so the app
+  can recognise its foods, it also receives <strong>that photo</strong>, on its own:
+  not the date, your symptoms or your notes.</li>
+  <li>Never the written diary, your symptoms or your notes.</li>
+</ul>
+<p>The request goes straight from your phone to that company, not through us, and its
+privacy policy applies. Your key stays on the phone, encrypted with a key held in the
+Android Keystore.</p>
+
+<h2 id="sources">Wikipedia, Wikibooks, Open Food Facts and USDA</h2>
+<p>When you check a dish with “Should I eat it?”, the app first looks in the dish book
+it carries: the main ingredients of thousands of dishes, taken from Wikipedia, and
+many recipes with their amounts, taken from Wikibooks, all kept on your phone. The
+app sends nothing to Wikibooks. When there's a connection, it sends <strong>Wikipedia</strong>
+(Wikimedia Foundation) <strong>only the dish name</strong>, to read the page that
+describes it. It never sends your diary, symptoms, the foods you avoid or anything
+that identifies you. Offline, the check still works with the dish book alone.</p>
+<p>The same goes for the <strong>diary</strong>. If you save a meal named after a dish
+the app doesn't know, with no recipe and no foods picked, the app sends Wikipedia
+<strong>only that name</strong>, to read what the dish is made of. The foods it finds
+show up in the meal and you can remove them. It never sends the date, the time, your
+other meals, your symptoms or anything that identifies you. Offline, the meal is saved
+just the same, without those foods.</p>
+<p>When you scan a product's barcode, the app sends <strong>Open Food Facts</strong>
+<strong>only that code</strong>, to read the product's ingredients and allergens. If Open Food Facts doesn't have the product or its
+ingredients, the app also sends <strong>only that same code</strong> to <strong>USDA
+FoodData Central</strong> (the U.S. Department of Agriculture, through api.data.gov),
+which collects the labels of products sold in the United States. If Open Food Facts
+has the product but not its ingredients, the app looks there for the same product in
+another pack, sending <strong>only the name and brand</strong> of the product you
+scanned.</p>
+<p>In every case the request goes straight from your phone to that service, not
+through us, and its privacy policy applies
+(<a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy">Wikimedia</a>,
+<a href="https://world.openfoodfacts.org/privacy">Open Food Facts</a>,
+<a href="https://www.usda.gov/privacy-policy">USDA</a>).</p>
+
+<h2>Reminders</h2>
+<p>Reminders are local notifications: your phone schedules and shows them, no server
+sends them. The app asks for permission to show notifications and to ring at the
+right time, and uses them only for this. Turn them off in the app or in Android
+settings.</p>
+
+<h2>Exports</h2>
+<p>The PDF summary for your doctor or dietitian and the CSV file of your diary are
+created on your phone and handed to the Android share menu. Where they go next is up
+to you.</p>
+
+<h2>Purchases</h2>
+<p>Plus is bought through <strong>Google Play</strong>. Google receives what concerns
+the purchase, as the payment provider, under its own privacy policy. We only see
+whether a purchase is active on the phone: not who you are, not how you paid. Cancel
+the subscription in the Play Store → profile icon → Payments &amp; subscriptions →
+Subscriptions.</p>
+
+<h2>Data collected</h2>
+<p><strong>None, by us.</strong> We don't collect personal data, have no user database
+and receive no usage statistics. The app contains no analytics or tracking tools,
+shows no ads and doesn't use the advertising identifier. The only automatic collection
+is ML Kit's, described in “Camera and photos”, which goes to Google and not to us. If
+you chose to share usage and diagnostics with Google in your phone's settings, Google
+Play may show us anonymous, aggregated crash reports.</p>
+
+<h2>Deletion</h2>
+<p>You can delete everything at any time from Me → Delete all my data (it also removes
+the PDFs and CSVs prepared for sharing), or by uninstalling the app. There's no need to ask us: we don't have a copy.</p>
+
+<h2>Children</h2>
+<p>The app is meant for adults and collects no data from anyone, so none from
+children either.</p>
+
+<h2>Your rights</h2>
+<p>The EU General Data Protection Regulation (GDPR) gives you rights of access,
+rectification, portability and erasure towards whoever processes your data. We
+process no personal data: what you enter is already entirely in your hands, and the
+CSV export gives it to you in a portable file. For data you send to OpenAI, Google or
+Anthropic with your own key, and for what Google receives with a purchase or from ML
+Kit, their policies apply.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the date at the top changes with it.</p>
+
+<h2>Contact</h2>
+<p>For any question:
+<a href="mailto:nicolom.dev.supporto@gmail.com">nicolom.dev.supporto@gmail.com</a></p>
+
+<footer>Controller: Nicolò Marinangeli · <a href="../support/">Support</a> · <a href="../terms-android/">Terms</a></footer>
+
+</body>
+</html>

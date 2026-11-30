@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Informativa sulla privacy (Android) — My Gut, My Way</title>
+<style>
+  :root { color-scheme: light dark; --accent: #52885f; }
+  body {
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    max-width: 42rem; margin: 0 auto; padding: 3rem 1.4rem 5rem;
+    color: #26231f; background: #faf7f2;
+  }
+  @media (prefers-color-scheme: dark) { body { color: #ece7e0; background: #17150f; } :root { --accent: #8cc39a; } }
+  a { color: var(--accent); }
+  h1 { font-size: 1.75rem; margin-bottom: .2rem; }
+  h2 { font-size: 1.12rem; margin-top: 2.5rem; }
+  .meta { opacity: .6; font-size: .9rem; margin-top: 0; }
+  .lead { font-size: 1.05rem; }
+  ul { padding-left: 1.2rem; }
+  li { margin-bottom: .5rem; }
+  footer { margin-top: 3.5rem; opacity: .6; font-size: .9rem; }
+</style>
+</head>
+<body>
+
+<h1>Informativa sulla privacy</h1>
+<p class="meta">My Gut, My Way per Android · aggiornata il 30 novembre 2026 · <a href="../en/privacy-android/">English</a> · <a href="../privacy/">versione per iPhone</a></p>
+
+<p class="lead">My Gut, My Way non ha account, non ha server, e chi la sviluppa non
+riceve nessuno dei tuoi dati. Il diario dei pasti e dei sintomi, gli alimenti che
+eviti, le ricette e la dispensa stanno soltanto sul tuo telefono. Qui sotto c'è ogni
+momento in cui l'app parla con l'esterno e cosa esattamente le esce di mano.</p>
+
+<h2>Cosa fa l'app</h2>
+<p>Propone ricette che rispettano gli alimenti che dici di evitare, tiene un diario
+di pasti, bevande, sintomi e altri fattori, prepara il menù della settimana e la
+lista della spesa, e aiuta a controllare etichette e menù. Non è un dispositivo
+medico: non fa diagnosi e non cura. Vedi i <a href="../termini-android/">termini d'uso</a>.</p>
+
+<h2>Dove stanno i tuoi dati</h2>
+<p>Tutto quello che inserisci — profilo, alimenti da evitare, diario, ricette
+salvate, menù, spesa, dispensa, promemoria — sta nella memoria privata dell'app
+<strong>sul tuo telefono</strong>, protetta dalla cifratura di Android. Non c'è
+registrazione e non c'è sincronizzazione con server nostri.</p>
+<p>Il diario contiene dati sulla salute. Proprio per questo resta sul telefono:
+non va a noi, e il diario scritto non va a nessun assistente di intelligenza
+artificiale, nemmeno se ne colleghi uno tuo. Quello che ne può uscire è il
+<strong>nome di un piatto</strong> che l'app non conosce, mandato da solo a Wikipedia
+per leggere di cosa è fatto (vedi <a href="#fonti">più sotto</a>), e, solo se hai
+collegato una tua chiave, la <strong>foto di un pasto</strong> che scatti (vedi
+<a href="#assistente">l'assistente</a>).</p>
+<p>I dati <strong>non fanno parte del backup automatico di Google</strong>: restano
+su questo telefono e non passano a uno nuovo. Per portarli con te c'è l'esportazione
+CSV. Se disinstalli l'app, se ne vanno con lei.</p>
+
+<h2>Fotocamera e foto</h2>
+<p>La fotocamera serve a leggere etichette, codici a barre, menù dei ristoranti e la
+tua dispensa. Il testo, i codici e i cibi vengono riconosciuti <strong>sul
+telefono</strong>, con ML Kit di Google incluso nell'app: la foto non viene caricata
+da nessuna parte. Se scegli una foto dalla galleria, il selettore di Android consegna
+all'app solo la foto che indichi.</p>
+<p>ML Kit, come gli altri strumenti di Google per gli sviluppatori, manda però a
+Google alcuni dati diagnostici sul proprio funzionamento: produttore, modello e
+versione di Android del telefono, nome e versione dell'app, quanto ci ha messo,
+eventuali codici d'errore, insieme a un identificativo legato a questa installazione
+che secondo Google non serve a riconoscere una persona. La foto e il testo letto non
+ci sono. Google usa questi dati per la diagnostica e per misurare l'uso di ML Kit;
+l'elenco completo è nella <a href="https://developers.google.com/ml-kit/android-data-disclosure">pagina
+di Google sui dati di ML Kit</a>. Noi non li vediamo.</p>
+
+<h2 id="assistente">L'assistente per le ricette</h2>
+<p>Su Android non c'è un assistente che funzioni dentro il telefono. Le idee di
+ricetta con l'intelligenza artificiale arrivano solo se aggiungi <strong>una tua
+chiave di ChatGPT (OpenAI), Gemini (Google) o Claude (Anthropic)</strong>, e dopo
+averti chiesto il consenso. Senza chiave l'app funziona lo stesso, col suo ricettario.</p>
+<ul>
+  <li>A quella società va la sola richiesta della ricetta — pasto, tempo, cucina,
+  alimenti da lasciare fuori, il piatto che controlli, quello che scrivi.</li>
+  <li>Se usi «Cucina con quello che ho in frigo», o fotografi un pasto nel diario
+  perché l'app ne riconosca i cibi, le va anche <strong>quella foto</strong>, da sola:
+  non la data, i sintomi o le note.</li>
+  <li>Mai il diario scritto, i sintomi o le note.</li>
+</ul>
+<p>La richiesta parte direttamente dal tuo telefono verso quella società, senza
+passare da noi, e vale la sua informativa sulla privacy. La chiave resta sul
+telefono, cifrata con una chiave custodita nell'Android Keystore.</p>
+
+<h2 id="fonti">Wikipedia, Wikibooks, Open Food Facts e USDA</h2>
+<p>Quando controlli un piatto con «Lo mangio?», l'app cerca prima nel ricettario
+che ha dentro: gli ingredienti principali di migliaia di piatti, presi da Wikipedia, e
+molte ricette con le dosi, prese da Wikibooks, tutto salvato sul telefono. A Wikibooks
+l'app non manda niente. Se c'è connessione, manda a <strong>Wikipedia</strong> (Wikimedia
+Foundation) <strong>solo il nome del piatto</strong>, per leggere la pagina che lo
+descrive. Non manda il diario, i sintomi, gli alimenti che eviti né niente che ti
+identifichi. Senza rete il controllo funziona lo stesso, col solo ricettario.</p>
+<p>Lo stesso vale per il <strong>diario</strong>. Se salvi un pasto col nome di un
+piatto che l'app non conosce, senza ricetta e senza cibi scelti, l'app manda a
+Wikipedia <strong>solo quel nome</strong>, per leggere di cosa è fatto. I cibi
+trovati compaiono nel pasto e puoi toglierli. Non manda la data, l'ora, gli altri
+pasti, i sintomi né niente che ti identifichi. Senza rete il pasto si salva lo
+stesso, senza quei cibi.</p>
+<p>Quando scansioni il codice a barre di un prodotto, l'app manda a <strong>Open Food
+Facts</strong> <strong>solo quel codice</strong>, per leggere ingredienti e allergeni
+del prodotto. Se Open Food Facts non ha il prodotto o i suoi ingredienti, l'app
+manda <strong>solo lo stesso codice</strong> anche a <strong>USDA FoodData Central</strong>
+(il Dipartimento dell'Agricoltura degli Stati Uniti, attraverso api.data.gov), che
+raccoglie le etichette dei prodotti venduti negli Stati Uniti. Se invece Open Food
+Facts ha il prodotto ma senza ingredienti, l'app ci cerca lo stesso prodotto in
+un'altra confezione, mandando <strong>solo nome e marca</strong> del prodotto
+scansionato.</p>
+<p>In tutti i casi la richiesta parte direttamente dal tuo telefono, senza
+passare da noi, e vale l'informativa di quel servizio
+(<a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy/it">Wikimedia</a>,
+<a href="https://world.openfoodfacts.org/privacy">Open Food Facts</a>,
+<a href="https://www.usda.gov/privacy-policy">USDA</a>).</p>
+
+<h2>Promemoria</h2>
+<p>I promemoria sono notifiche locali: le programma e le mostra il telefono, nessun
+server ce le manda. L'app chiede il permesso di mostrare notifiche e di suonare
+all'ora giusta, e li usa solo per questo. Si spengono dall'app o dalle impostazioni
+di Android.</p>
+
+<h2>Esportazioni</h2>
+<p>Il riepilogo PDF per il medico o il dietista e il file CSV del diario vengono
+creati sul telefono e consegnati al menu di condivisione di Android. Dove vanno
+dopo lo decidi tu.</p>
+
+<h2>Acquisti</h2>
+<p>Plus si compra con <strong>Google Play</strong>. Google riceve quello che riguarda
+l'acquisto, in quanto gestore del pagamento, secondo la sua informativa. Noi vediamo
+soltanto se un acquisto risulta attivo sul telefono: non chi sei, non come hai pagato.
+L'abbonamento si disdice dal Play Store → icona del profilo → Pagamenti e abbonamenti
+→ Abbonamenti.</p>
+
+<h2>Dati raccolti</h2>
+<p><strong>Nessuno, da parte nostra.</strong> Non raccogliamo dati personali, non
+abbiamo un database di utenti, non riceviamo statistiche d'uso. L'app non contiene
+strumenti di analisi o di tracciamento, non mostra pubblicità e non usa
+l'identificativo pubblicitario. L'unica raccolta automatica è quella di ML Kit
+descritta in «Fotocamera e foto», che va a Google e non a noi. Se nelle impostazioni
+del telefono hai scelto di condividere i dati di utilizzo e diagnostica con Google,
+Google Play può mostrarci rapporti anonimi e aggregati sugli arresti dell'app.</p>
+
+<h2>Cancellazione</h2>
+<p>Puoi cancellare tutto quando vuoi da Io → Elimina tutti i miei dati (toglie
+anche i PDF e i CSV preparati per la condivisione), oppure disinstallando l'app. Non
+serve chiederlo a noi: non abbiamo una copia.</p>
+
+<h2>Minori</h2>
+<p>L'app è pensata per adulti e non raccoglie dati di nessuno, quindi nemmeno di
+minori.</p>
+
+<h2>I tuoi diritti</h2>
+<p>Il Regolamento europeo (GDPR) riconosce diritti di accesso, rettifica,
+portabilità e cancellazione verso chi tratta i tuoi dati. Noi non trattiamo
+nessun dato personale: quelli che inserisci sono già tutti nelle tue mani, e
+l'esportazione CSV te li dà in un file portabile. Per i dati inviati a OpenAI,
+Google o Anthropic con una tua chiave, e per quelli che Google riceve con l'acquisto
+o da ML Kit, valgono le loro informative.</p>
+
+<h2>Modifiche</h2>
+<p>Se questa informativa cambia, cambia anche la data in cima.</p>
+
+<h2>Contatti</h2>
+<p>Per qualsiasi domanda:
+<a href="mailto:nicolom.dev.supporto@gmail.com">nicolom.dev.supporto@gmail.com</a></p>
+
+<footer>Titolare: Nicolò Marinangeli · <a href="../supporto/">Supporto</a> · <a href="../termini-android/">Termini</a></footer>
+
+</body>
+</html>
