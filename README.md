@@ -16,3 +16,5 @@ Le pagine di **DeckSleeve** stanno in `decksleeve/`: `privacy/` e `supporto/` in
 Le pagine di **My Gut, My Way** stanno in `mygutmyway/`: `privacy/`, `supporto/` e `termini/` in italiano, `en/privacy/`, `en/support/` e `en/terms/` in inglese.
 
 Le pagine di **Marea** stanno in `marea/`: `privacy/` e `supporto/` in italiano, `en/privacy/` e `en/support/` in inglese.
+
+Le pagine di **Richiama** stanno in `richiama/`: `privacy/` e `supporto/` in italiano, `en/privacy/` e `en/support/` in inglese.
