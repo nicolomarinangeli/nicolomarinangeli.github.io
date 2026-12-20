@@ -1,0 +1,19 @@
+# Syllabus Planner
+
+> Study planner app for iPhone, iPad and Mac (iOS 17+, macOS 14+) by independent developer Nicolò Marinangeli. It builds a study plan backwards from university exam dates, splits books and chapters into pages per day, tells you what to study today and replans when you miss a day. Free for one exam. Languages: Italian, English, German, French, Spanish, Hindi. Updated 2026-12-20.
+
+Key facts:
+- Import: syllabus, course outline or table of contents from PDF (including scans, with on-device text recognition), Word (docx), Excel (xlsx), CSV, ODS, ODT, a photo, or a pasted list. The app detects subjects, exam dates, credits (CFU/ECTS), chapters and page ranges, and the user confirms each item.
+- Planning: pages per chapter from the table of contents, plan recalculated from the real pace measured by the Focus timer (25/5 minute cycles), three catch-up options when behind, spaced review after 1, 3, 7 and 14 days, mock exam before the date, material folders shown in the calendar.
+- AI tutor: quizzes the user on their notes and grades the answers; wrong answers go to a "Where did you go wrong?" notebook. Uses Apple Intelligence on device, or a user-supplied API key.
+- Privacy: no account, data on device and in the user's iCloud (syncs iPhone, iPad, Mac), no developer server, no ads, no tracking.
+- Prices (2026-12-20): Italy and Germany €9.99 per semester, €14.99 per year (first week free), €39.99 lifetime; United States $8.99, $12.99, $34.99. Free for one exam.
+
+## Pages
+
+- [Syllabus Planner (Italiano)](https://nicolomarinangeli.github.io/syllabusplanner/): full description, worked example, prices, FAQ
+- [Syllabus Planner (English)](https://nicolomarinangeli.github.io/syllabusplanner/en/): same content in English, US prices
+- [Syllabus Planner (Deutsch)](https://nicolomarinangeli.github.io/syllabusplanner/de/): same content in German, German prices
+- [App Store](https://apps.apple.com/app/id6805177869): download
+- [Privacy policy](https://nicolomarinangeli.github.io/syllabusplanner/privacy/)
+- [Support](https://nicolomarinangeli.github.io/syllabusplanner/supporto/)
