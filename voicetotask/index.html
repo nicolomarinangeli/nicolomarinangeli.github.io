@@ -1,30 +1,236 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="it">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>VoiceToTask</title>
+<title>VoiceToTask — registra e trascrivi lezioni, riunioni e memo vocali con l'AI</title>
+<meta name="description" content="VoiceToTask è un'app per iPhone che registra lezioni, riunioni e memo vocali, li trascrive sul dispositivo e ne ricava riassunto, task e scadenze. Niente server, niente account. Gratis, con Pro opzionale.">
+<link rel="canonical" href="https://nicolomarinangeli.github.io/voicetotask/">
+<link rel="alternate" hreflang="it" href="https://nicolomarinangeli.github.io/voicetotask/">
+<link rel="alternate" hreflang="en" href="https://nicolomarinangeli.github.io/voicetotask/en/">
+<link rel="alternate" hreflang="x-default" href="https://nicolomarinangeli.github.io/voicetotask/en/">
+<meta property="og:title" content="VoiceToTask — la sbobina con l'AI per iPhone">
+<meta property="og:description" content="Registra, trascrive sul dispositivo e ricava task, scadenze e decisioni. Niente succede senza la tua conferma.">
+<meta property="og:url" content="https://nicolomarinangeli.github.io/voicetotask/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "VoiceToTask",
+      "alternateName": ["Sbobina AI - VoiceToTask"],
+      "description": "App per iPhone che registra la voce, la trascrive sul dispositivo e ricava riassunto, task, scadenze e decisioni da lezioni, riunioni, interviste e note vocali. Le proposte dell'AI si confermano in una schermata di revisione. Nessun server dello sviluppatore, nessun account.",
+      "applicationCategory": "ProductivityApplication",
+      "operatingSystem": "iOS 17 o successivo",
+      "inLanguage": [
+        "it",
+        "en",
+        "es",
+        "fr",
+        "de",
+        "hi"
+      ],
+      "url": "https://nicolomarinangeli.github.io/voicetotask/",
+      "downloadUrl": "https://apps.apple.com/app/id6805474766",
+      "author": {
+        "@type": "Person",
+        "name": "Nicolò Marinangeli"
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Gratis",
+          "price": "0",
+          "priceCurrency": "EUR"
+        },
+        {
+          "@type": "Offer",
+          "name": "Mensile",
+          "price": "1.99",
+          "priceCurrency": "EUR"
+        },
+        {
+          "@type": "Offer",
+          "name": "Annuale",
+          "price": "18.99",
+          "priceCurrency": "EUR"
+        },
+        {
+          "@type": "Offer",
+          "name": "Per sempre",
+          "price": "29.99",
+          "priceCurrency": "EUR"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Che app uso per trascrivere una lezione o una riunione con l'AI sull'iPhone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "VoiceToTask registra, trascrive sul dispositivo e ne ricava riassunto, task e punti importanti. Ha una modalità Lezione e una Riunione; la prima lezione è gratis."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Serve una chiave API o un abbonamento a un servizio di AI?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Su un iPhone con Apple Intelligence l'app funziona senza configurare niente e l'analisi resta sul dispositivo. Le chiavi servono solo se preferisci un motore cloud."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Funziona su un iPhone senza Apple Intelligence?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "L'app gira da iOS 17 e trascrive sempre. Per ricavare task e riassunto serve però un motore: Apple Intelligence, dove c'è, oppure un servizio di AI con una tua chiave."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Dove finisce la mia voce?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "L'audio resta sul dispositivo e, con iCloud attivo, nel database privato del tuo account: chi sviluppa l'app non può leggerlo. Ai motori AI va solo il testo, mai l'audio."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quanto costa VoiceToTask?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "È gratis per registrare, trascrivere ed estrarre task e scadenze. Pro costa, sull'App Store italiano, 1,99 € al mese, 18,99 € all'anno con 7 giorni di prova gratuita, oppure 29,99 € una volta sola."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "L'AI può creare task che non ho chiesto?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Quello che l'AI trova resta una proposta finché non lo confermi nella schermata di revisione; quello che scarti non torna."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "In che lingue è disponibile?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Italiano, inglese, spagnolo, francese, tedesco e hindi. Le registrazioni restano nella lingua in cui le hai dette."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 <style>
-:root { color-scheme: light dark; --fg:#1c1c1e; --bg:#fff; --muted:#6b6b70; }
-@media (prefers-color-scheme: dark) { :root { --fg:#f2f2f7; --bg:#000; --muted:#98989d; } }
-body { margin:0 auto; padding:4rem 1.25rem; max-width:36rem; background:var(--bg); color:var(--fg);
-  font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; }
-h1 { font-size:2rem; margin:0 0 .25rem; }
-.tag { color:var(--muted); margin:0 0 2.5rem; }
-ul { list-style:none; padding:0; }
-li { margin:.75rem 0; }
-a { color:inherit; }
-.scarica { display:inline-block; margin:0 0 2rem; padding:.75rem 1.3rem; border-radius:999px;
-  background:var(--fg); color:var(--bg); text-decoration:none; font-weight:600; }
+  :root { color-scheme: light dark; --testo: #1c1c1e; --fondo: #ffffff; --riga: #e5e5ea; }
+  @media (prefers-color-scheme: dark) { :root { --testo: #f2f2f7; --fondo: #000; --riga: #2c2c2e; } }
+  body { font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    max-width: 42rem; margin: 0 auto; padding: 4rem 1.4rem 5rem; color: var(--testo); background: var(--fondo); }
+  h1 { font-size: 2rem; line-height: 1.2; margin-bottom: .3rem; }
+  h2 { font-size: 1.25rem; margin-top: 2.8rem; }
+  h3 { font-size: 1.02rem; margin: 1.6rem 0 .3rem; }
+  .meta { opacity: .65; font-size: .95rem; margin-top: 0; }
+  .lead { font-size: 1.08rem; margin-top: 1.8rem; }
+  ol, ul { padding-left: 1.3rem; } li { margin-bottom: .45rem; }
+  table { border-collapse: collapse; width: 100%; margin-top: .6rem; }
+  td, th { text-align: left; padding: .5rem .4rem; border-bottom: 1px solid var(--riga); vertical-align: top; }
+  th { font-weight: 600; }
+  a { color: inherit; }
+  .scarica { display: inline-block; margin-top: 1.6rem; padding: .75rem 1.3rem; border-radius: 999px;
+    background: var(--testo); color: var(--fondo); text-decoration: none; font-weight: 600; }
+  .piccolo { font-size: .9rem; opacity: .7; }
+  ul.links { list-style: none; padding: 0; margin-top: 2.5rem; }
+  footer { margin-top: 4rem; opacity: .65; font-size: .9rem; }
 </style>
 </head>
 <body>
+<main>
+
 <h1>VoiceToTask</h1>
-<p class="tag">La tua voce. La tua AI. I tuoi dati.</p>
+<p class="meta">Sbobina e memo vocali con l'AI · iPhone · <a href="en/" hreflang="en">English</a></p>
+
+<p class="lead"><strong>VoiceToTask è un'app per iPhone che registra la tua voce, la trascrive sul dispositivo e ricava da quello che hai detto task, scadenze, decisioni e un riassunto.</strong> Serve per sbobinare lezioni e riunioni, per fare un memo vocale che non resta un file da riascoltare, o per svuotare la testa a voce (brain dump). Quello che l'AI trova resta una proposta: diventa un task solo quando lo confermi.</p>
+
 <a class="scarica" href="https://apps.apple.com/app/apple-store/id6805474766?pt=129348976&amp;ct=sito&amp;mt=8">Scarica sull'App Store</a>
+
+<h2>Come funziona</h2>
+<ol>
+  <li><strong>Registri.</strong> Una nota rapida, una riunione, una lezione o un'intervista: quattro modi di ascoltare, ognuno cerca cose diverse.</li>
+  <li><strong>L'app trascrive sul dispositivo</strong> e poi capisce cosa hai detto: task, scadenze, decisioni, punti importanti, domande rimaste aperte.</li>
+  <li><strong>Tu confermi.</strong> Le proposte passano da una schermata di revisione dove correggi, scegli e confermi. Solo allora nasce un task, una notifica o una voce in Promemoria.</li>
+  <li><strong>Riascolti il punto giusto.</strong> Ogni elemento è agganciato al secondo dell'audio in cui l'hai detto: un tocco e lo risenti.</li>
+</ol>
+
+<h2>Cosa fa</h2>
 <ul>
-  <li><a href="privacy.html">Informativa sulla privacy — Privacy Policy</a></li>
-  <li><a href="support.html">Assistenza — Support</a></li>
+  <li><strong>Trascrizione sul dispositivo</strong>, registrazioni illimitate anche gratis.</li>
+  <li><strong>Task e scadenze</strong> estratti dalla voce, anche dette a parole («venerdì prossimo»).</li>
+  <li><strong>Quattro modalità:</strong> nota rapida, riunione, lezione, intervista.</li>
+  <li><strong>Il motore lo scegli tu:</strong> Apple Intelligence sul dispositivo, oppure un servizio di AI con la tua chiave. Nessun nostro server in mezzo.</li>
+  <li><strong>Ricerca</strong> fra titoli, riassunti, trascrizioni, task e segnalibri; con Pro e un motore cloud anche per significato.</li>
+  <li><strong>Domande a una registrazione</strong> (Pro): le frasi riportate sono verificate sulla trascrizione.</li>
+  <li><strong>Esporta</strong> in testo, Markdown o PDF; i task confermati vanno in Promemoria.</li>
+  <li><strong>Sincronizzazione con iCloud</strong> fra i tuoi dispositivi, nel database privato del tuo account.</li>
+  <li><strong>Sei lingue:</strong> italiano, inglese, spagnolo, francese, tedesco e hindi.</li>
 </ul>
+
+<h2>Per chi è</h2>
+<p>Per studenti che vogliono sbobinare le lezioni, per chi lavora e registra riunioni, per chi ha idee e impegni che gli escono a voce mentre cammina o guida. Per chi vuole che le proprie registrazioni restino sul telefono.</p>
+
+<h2>Prezzi</h2>
+<table>
+  <tr><th>Piano</th><th>Prezzo</th><th>Cosa comprende</th></tr>
+  <tr><td>Gratis</td><td>0 €</td><td>Registrazioni illimitate, trascrizione sul dispositivo, task e scadenze, motore sul dispositivo o con la tua chiave</td></tr>
+  <tr><td>Pro mensile</td><td>1,99 €</td><td>Riunione, Lezione e Intervista, ricerca per significato, domande alla registrazione, esportazione in PDF</td></tr>
+  <tr><td>Pro annuale</td><td>18,99 €</td><td>Come il mensile, con 7 giorni di prova gratuita</td></tr>
+  <tr><td>Pro per sempre</td><td>29,99 €</td><td>Un pagamento solo, niente rinnovi</td></tr>
+</table>
+<p class="piccolo">Prezzi dell'App Store italiano al 18 dicembre 2026; la prima lezione è gratis. Negli altri paesi l'App Store mostra il prezzo locale.</p>
+
+<h2>Privacy</h2>
+<p>L'audio resta sul dispositivo. Se per la tua lingua manca il modello di riconoscimento locale, iOS lo invia ad Apple per trascriverlo: la scheda di ogni registrazione dice quale percorso è stato usato. Ai motori AI va solo il testo, mai l'audio. Non c'è un account da creare e non c'è tracciamento. Dettagli nell'<a href="privacy.html">informativa sulla privacy</a>.</p>
+
+<h2>Domande frequenti</h2>
+
+<h3>Che app uso per trascrivere una lezione o una riunione con l'AI sull'iPhone?</h3>
+<p>VoiceToTask registra, trascrive sul dispositivo e ne ricava riassunto, task e punti importanti. Ha una modalità Lezione e una Riunione; la prima lezione è gratis.</p>
+
+<h3>Serve una chiave API o un abbonamento a un servizio di AI?</h3>
+<p>No. Su un iPhone con Apple Intelligence l'app funziona senza configurare niente e l'analisi resta sul dispositivo. Le chiavi servono solo se preferisci un motore cloud.</p>
+
+<h3>Funziona su un iPhone senza Apple Intelligence?</h3>
+<p>L'app gira da iOS 17 e trascrive sempre. Per ricavare task e riassunto serve però un motore: Apple Intelligence, dove c'è, oppure un servizio di AI con una tua chiave.</p>
+
+<h3>Dove finisce la mia voce?</h3>
+<p>L'audio resta sul dispositivo e, con iCloud attivo, nel database privato del tuo account: chi sviluppa l'app non può leggerlo. Ai motori AI va solo il testo, mai l'audio.</p>
+
+<h3>Quanto costa VoiceToTask?</h3>
+<p>È gratis per registrare, trascrivere ed estrarre task e scadenze. Pro costa, sull'App Store italiano, 1,99 € al mese, 18,99 € all'anno con 7 giorni di prova gratuita, oppure 29,99 € una volta sola.</p>
+
+<h3>L'AI può creare task che non ho chiesto?</h3>
+<p>No. Quello che l'AI trova resta una proposta finché non lo confermi nella schermata di revisione; quello che scarti non torna.</p>
+
+<h3>In che lingue è disponibile?</h3>
+<p>Italiano, inglese, spagnolo, francese, tedesco e hindi. Le registrazioni restano nella lingua in cui le hai dette.</p>
+
+<ul class="links">
+  <li><a href="privacy.html">Informativa sulla privacy</a></li>
+  <li><a href="support.html">Assistenza</a></li>
+</ul>
+
+</main>
+<footer>
+  <p>Nicolò Marinangeli · <a href="mailto:nicolom.dev.supporto@gmail.com">nicolom.dev.supporto@gmail.com</a></p>
+  <p>Aggiornato il 18 dicembre 2026.</p>
+</footer>
 </body>
 </html>
